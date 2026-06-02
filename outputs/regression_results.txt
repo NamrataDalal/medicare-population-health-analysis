@@ -1,0 +1,25 @@
+
+Call:
+lm(formula = pqi_composite ~ bene_dual_pct + bene_race_black_pct + 
+    bene_race_hspnc_pct + bene_avg_age + er_visits_per_1000_benes, 
+    data = medicare_states)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-67.95 -17.46   5.35  18.73  90.95 
+
+Coefficients:
+                          Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              -125.0929   613.5423  -0.204  0.83936    
+bene_dual_pct            -121.6047   124.7075  -0.975  0.33471    
+bene_race_black_pct       246.4103    69.0778   3.567  0.00087 ***
+bene_race_hspnc_pct       -72.1103   129.5276  -0.557  0.58048    
+bene_avg_age               -0.4197     8.0860  -0.052  0.95883    
+er_visits_per_1000_benes    0.6294     0.1292   4.870 1.42e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 36.4 on 45 degrees of freedom
+Multiple R-squared:  0.5602,	Adjusted R-squared:  0.5113 
+F-statistic: 11.46 on 5 and 45 DF,  p-value: 3.612e-07
+
