@@ -10,7 +10,7 @@ Which demographic and utilization factors are associated with higher rates of pr
 - The model explains 56% of variation in preventable hospitalization rates across states
 - Proportion of Black beneficiaries was the strongest predictor (p < 0.001), reflecting well-documented racial disparities in access to preventive primary care
 - ER visit rates were significantly associated with preventable hospitalizations (p < 0.001), suggesting high ER utilization signals gaps in primary care access
-- States with the highest preventable hospitalization rates were concentrated in the South and Sotheast
+- States with the highest preventable hospitalization rates were concentrated in the South and Southeast
 
 ## Data Source
 CMS Medicare Geographic Variation by National, State and County 2024
@@ -29,7 +29,7 @@ https://data.cms.gov
 - outputs/plot1_top_bottom_states.png shows state rankings
 - outputs/plot2_dualeligibility_pqi.png shows income vs hospitalizations
 - outputs/plot3_race_pqi.png shows race vs hospitalizations
-- outputs/regression_ts.txt contains the full regression output
+- outputs/regression_results.txt contains the full regression output
 
 ## Tools and Skills Demonstrated
 - R with tidyverse, ggplot2, and janitor
